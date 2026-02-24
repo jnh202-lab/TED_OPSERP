@@ -1,0 +1,25 @@
+terra-erp/
+  middleware.ts
+  src/
+    app/
+      page.tsx
+      login/page.tsx
+      app/layout.tsx
+      app/page.tsx
+      app/projects/page.tsx
+      app/projects/new/page.tsx
+      app/projects/[id]/page.tsx
+      app/projects/[id]/generate-template/page.tsx
+      app/admin/templates/page.tsx
+      app/admin/team/page.tsx
+      app/client/page.tsx
+      auth/signout/route.ts
+      api/bootstrap-org/route.ts
+      api/invite/route.ts
+      api/accept-invite/route.ts
+      api/generate-from-template/route.ts
+    lib/
+      supabase/server.ts
+      supabase/browser.ts
+      auth/roles.ts
+      templates/defaults.ts
